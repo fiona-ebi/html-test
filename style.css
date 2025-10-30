@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 100%;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navlinks {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    background-color: lightgoldenrodyellow;
+    border: 2px solid #222;
+    width: 35px;
+    height: 35px;
+    
+}
+.faith{
+    font-size: 18px;
+    margin: 0;
+    writing-mode: horizontal-tb;
+    text-orientation: sideways;
+}
+
+.navlinks li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+}
+
+.navlinks li a:hover{
+    color: #777;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+}
+
+.tree {
+    background-image: url(trees.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+.tree-text {
+    position: relative;
+    z-index: 2;
+}
+
+.tree-text h1{
+    font-family: 'Great Vibes', cursive;
+    font-size:70px ;
+    font-style: italic;
+    color:black
+}
+
+.tree::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.tree-text p {
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.tree-text span {
+  display: block;
+  margin-top: 20px;
+  font-size: 50px;
+  color: #ddd;
+}
+
+.what-we-do {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.title-bar {
+  background-color: #fff;
+  text-align: center;
+  padding: 50px 0 30px 0;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.title-bar h2 {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.underline {
+  width: 100px;
+  height: 2px;
+  background-color: #000;
+  margin: auto;
+}
+
+.fred {
+  background-size: cover;
+  background-position: center;
+  height: 70vh; 
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url(art.jpg);
+}
+
+.fred::before {
+  background-color: rgba(0, 0, 0, 0.8); /* dark transparent layer */
+  color: white;
+  padding: 40px;
+  border-radius: 8px;
+  max-width: 700px;
+}
+
+.fred p{
+    font-size: 30px;
+    color: #fff;
+}
+
+.eric{
+  width: 300px;
+  height: 2px;
+  background-color: #000;
+  margin: auto;
+}
+
+.art{
+  width: 90%;
+  max-width: 1000px;
+  margin: 50px auto;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: 1px solid black;
+}
+
+.gallery-item .text {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  color: white;
+  font-size: 25px;
+  font-weight: 400;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+}
+
+.gallery-item.large {
+  height: 300px;
+  margin-bottom: 10px;
+}
+
+.gallery-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.gallery-row .gallery-item {
+  height: 200px;
+}
+
+.footer-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background-color: #f9f8e8; /* cream */
+  border: 1px solid black;
+  padding: 0; /* remove inside padding so heights align */
+  margin-top: 20px;
+}
+
+/* Make all boxes the same height */
+.footer-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertically center content */
+  padding: 40px 20px;
+  height: 100%; /* ensure they stretch evenly */
+}
+
+/* Shared styles */
+.footer-box.brand h2 {
+  font-size: 28px;
+  color: #111;
+  font-weight: 600;
+  margin: 0;
+  border-right: 2px thin black;
+}
+
+.footer-box.links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-box.links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-box.links ul li a {
+  text-decoration: none;
+  color: #111;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.footer-box.links ul li a:hover {
+  color: #555;
+}
+
+/* Black "Stay in the Loop" section */
+.footer-box.form {
+  background-color: #111; /* black background */
+  color: white;
+  border-left: 1px solid black; /* keeps division line visible */
+}
+
+.footer-box.form h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.footer-box.form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-box.form input {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+.footer-box.form button {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.footer-box.form button:hover {
+  background-color: #f1f1f1;
+}
+
+.footer-box.brand {
+  position: relative; /* so the line can be positioned inside it */
+}
+
+.footer-box.brand::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 100%; /* makes the line stretch full height */
+  background-color: black;
+  left: 200px;
+}
